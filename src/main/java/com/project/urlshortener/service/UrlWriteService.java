@@ -1,11 +1,7 @@
 package com.project.urlshortener.service;
 
-import lombok.AccessLevel;
-import lombok.experimental.FieldDefaults;
-import org.springframework.stereotype.Service;
+import com.project.urlshortener.dto.request.URLWriteRequest;
 
-@Service
-@FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
-public class UrlWriteService {
-
+public interface UrlWriteService {
+    String shorten(URLWriteRequest originalURL);
 }

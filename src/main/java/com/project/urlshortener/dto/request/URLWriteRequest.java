@@ -16,4 +16,6 @@ public class URLWriteRequest {
     @URL(message = "Invalid URL format")
     @NotBlank(message = "URL cannot be blank")
     String url;
+
+    Integer expireDays;
 }
